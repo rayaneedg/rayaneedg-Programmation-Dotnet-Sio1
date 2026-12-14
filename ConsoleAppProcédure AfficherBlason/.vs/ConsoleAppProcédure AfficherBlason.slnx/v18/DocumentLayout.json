@@ -1,10 +1,10 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\rouali\\source\\repos\\ConsoleAppProc\u00E9dure AfficherBlason\\",
+  "WorkspaceRootPath": "C:\\Users\\rouali\\Documents\\tp\\rayaneedg-Programmation-Dotnet-Sio1\\ConsoleAppProc\u00E9dure AfficherBlason\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{090E0A81-CAA6-4869-B52A-46187C30EDB2}|ConsoleAppProc\u00E9dure AfficherBlason\\ConsoleAppProc\u00E9dure AfficherBlason.csproj|c:\\users\\rouali\\source\\repos\\consoleappproc\u00E9dure afficherblason\\consoleappproc\u00E9dure afficherblason\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{090E0A81-CAA6-4869-B52A-46187C30EDB2}|ConsoleAppProc\u00E9dure AfficherBlason\\ConsoleAppProc\u00E9dure AfficherBlason.csproj|solutionrelative:consoleappproc\u00E9dure afficherblason\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F2596CBA-93D0-B988-A93F-DF75353E6F0E}|ConsoleAppProc\u00E9dure AfficherBlason\\ConsoleAppProc\u00E9dure AfficherBlason.csproj|c:\\users\\rouali\\documents\\tp\\rayaneedg-programmation-dotnet-sio1\\consoleappproc\u00E9dure afficherblason\\consoleappproc\u00E9dure afficherblason\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2596CBA-93D0-B988-A93F-DF75353E6F0E}|ConsoleAppProc\u00E9dure AfficherBlason\\ConsoleAppProc\u00E9dure AfficherBlason.csproj|solutionrelative:consoleappproc\u00E9dure afficherblason\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -20,11 +20,11 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\rouali\\source\\repos\\ConsoleAppProc\u00E9dure AfficherBlason\\ConsoleAppProc\u00E9dure AfficherBlason\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\rouali\\Documents\\tp\\rayaneedg-Programmation-Dotnet-Sio1\\ConsoleAppProc\u00E9dure AfficherBlason\\ConsoleAppProc\u00E9dure AfficherBlason\\Program.cs",
               "RelativeDocumentMoniker": "ConsoleAppProc\u00E9dure AfficherBlason\\Program.cs",
-              "ToolTip": "C:\\Users\\rouali\\source\\repos\\ConsoleAppProc\u00E9dure AfficherBlason\\ConsoleAppProc\u00E9dure AfficherBlason\\Program.cs",
+              "ToolTip": "C:\\Users\\rouali\\Documents\\tp\\rayaneedg-Programmation-Dotnet-Sio1\\ConsoleAppProc\u00E9dure AfficherBlason\\ConsoleAppProc\u00E9dure AfficherBlason\\Program.cs",
               "RelativeToolTip": "ConsoleAppProc\u00E9dure AfficherBlason\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-10T13:14:21.777Z",
               "EditorCaption": ""
